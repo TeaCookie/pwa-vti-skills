@@ -1,7 +1,8 @@
 {
   "name": "pwa-vti-skills",
-  "version": "0.1.0",
-  "description": "Workflow skills for making a small on-device tool-calling model (Cactus Needle) accurate in a vanilla PWA: tool surface and eval cases, training data, fine-tune/build/evaluate, and running it in a service worker.",
+  "version": "0.2.0",
+  "license": "MIT",
+  "description": "Workflow skills for making a small on-device tool-calling model (Cactus Needle) accurate in a vanilla PWA: tool surface and eval cases, training data, fine-tune/build/evaluate, wiring validated calls into the app, and hosting choices including service workers.",
   "author": { "name": "TeaCookie", "url": "https://github.com/TeaCookie" },
   "homepage": "https://github.com/TeaCookie/pwa-vti-skills",
   "repository": "https://github.com/TeaCookie/pwa-vti-skills",

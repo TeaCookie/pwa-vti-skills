@@ -1,12 +1,13 @@
 {
   "name": "pwa-vti-skills",
+  "description": "Skills for fine-tuning a Cactus Needle tool-calling model and wiring it into a vanilla PWA, with bundled starter harness scripts.",
   "owner": { "name": "TeaCookie", "url": "https://github.com/TeaCookie" },
   "plugins": [
     {
       "name": "pwa-vti-skills",
       "source": "./",
-      "description": "Workflow skills for taking a repo to an accurate fine-tuned on-device Cactus Needle model, and hosting it in a PWA.",
-      "version": "0.1.0"
+      "description": "Workflow skills for taking a repo to an accurate fine-tuned on-device Cactus Needle model, wiring its calls into the app, and choosing a hosting model (dedicated/shared/service worker).",
+      "version": "0.2.0"
     }
   ]
 }
